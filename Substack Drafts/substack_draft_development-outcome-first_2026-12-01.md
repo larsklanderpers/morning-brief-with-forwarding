@@ -5,7 +5,7 @@ Function: DEVELOPMENT, part 1 of a several-week arc (week 1 = outcome + design p
 Thread: Adoption and Change -- the function-by-function run (support 3 Nov; development from 1 Dec)
 Builds on: Tue 3 Nov "The First Conversation" (the three checks become this build's acceptance criteria); Sat 31 Oct Duet piece (Grok Bot, two chiefs of staff, Projects in Claude Code)
 Date: Tue 1 Dec 2026
-TUESDAY GATE: PASS (per week-plan_2026-11-30.md) -- manager's act: agree the outcome and the principles with the dev lead before any code, then hand both to two bots and a Project-per-part structure.
+TUESDAY GATE: PASS (per week-plan_2026-11-30.md) -- manager's act: agree the outcome and the principles with the dev lead before any code, then hand both to two bots and one Claude Project over all four parts.
 -->
 
 <!--
@@ -91,11 +91,13 @@ The split matters more than either bot. The one that writes the code is not the 
 
 Grok Bot is my stack, and none of this depends on it. The same two roles work as a pair of Claude Projects, two custom GPTs or two Gemini Gems. What matters is that there are two of them, with separate jobs, reading the same page.
 
-## One Project per part
+## One Project over all four parts
 
-The second helper is structural. Each of the four parts gets its own Claude Project, and the instructions for each Project are the design principles: the shared ones first, word for word the same in all four, then the two or three that apply only to that part. The database Project might carry "changes are additive." The customer-local Project might carry "anything a second customer needs moves to the code repo." The broker integration Project carries whatever keeps the broker exactly as it was before the build started. A developer, or a bot, working in any one of the four starts every session already holding the outcome and the rules for that part.
+![One build, one Project: the outcome and shared principles at the top, the four parts underneath, the two bots reading from it, and every pull request ending with the lead.](../Substack%20Graphics/outcome-first-management-plane_2026-12-01.png)
 
-Anthropic now has two things called Projects (the classic one in the Claude chat is a folder of instructions and files; the newer one in Claude Code runs work against your repositories), and either fits this shape. One caution, from when I looked at the newer kind in October: it belonged to one person and could not be shared. So the source of truth lives in the repository, in a principles file and in each repo's `CLAUDE.md` (the standing-instructions file Claude Code picks up in that repo), and gets pasted into the Projects from there. When a principle changes, it changes in one place, through a pull request, which PR PM reads like any other.
+The second helper is structural. The whole build lives in one Claude Project, and that Project is the management plane: one place where the outcome, the principles and all four parts sit side by side, so you can see the build as a whole instead of four repositories that happen to share a customer. The Project's instructions are the design principles, the shared ones first, then a short section for each part with the two or three rules that apply only there. The database part might carry "changes are additive." The customer-local part might carry "anything a second customer needs moves to the code repo." The broker integration carries whatever keeps the broker exactly as it was before the build started. Every task in the build, whichever part it touches, starts already holding the outcome and the rules for the part it is in.
+
+The newer Projects in Claude Code fit this shape closely: one project holds several repositories, runs each task as its own thread, and every thread shares the same instructions and memory. (The classic Project in the Claude chat, a folder of instructions and files, works too; you just lose the threads.) One caution: a Claude Code project belongs to one person and cannot be shared with anyone else, which is how Anthropic's own documentation describes it this week. So the source of truth lives in the repository, in a principles file and in each repo's `CLAUDE.md` (the standing-instructions file Claude Code picks up in that repo), and the Project reads it from there. When a principle changes, it changes in one place, through a pull request, which PR PM reads like any other.
 
 What all of this costs is two conversations of an hour or so each, and one file. The bots run on a subscription you may already be paying for; mine run on the $30 a month Grok tier I wrote about in October. Set that against a sprint of well-written code that builds the wrong dashboard.
 
@@ -107,7 +109,7 @@ The first prompt is the one I would bring to the outcome conversation. Run it wi
 Interview a manager and a development lead, one question at a time, to agree the outcome of [one-sentence build] for [customer type] before any code is written. Ask who opens it and what they decide, what they do today instead, and what would make them stop trusting it. If either of us answers with a feature, ask what decision it serves; if we disagree, quote both. Finish with OUTCOME (no features), three YES/NO ACCEPTANCE CRITERIA, OUT OF SCOPE, and OPEN DISAGREEMENTS.
 ```
 
-The open disagreements are the most useful part of the output. Each one is something the two of you would otherwise have found out at the demo. The fuller version, both bot instruction blocks and a Project skeleton for each of the four parts are in the addendum.
+The open disagreements are the most useful part of the output. Each one is something the two of you would otherwise have found out at the demo. The fuller version, both bot instruction blocks and the instructions for the one Project that holds all four parts are in the addendum.
 
 ## Next on this build
 
@@ -189,41 +191,46 @@ Before you open a PR: run the tests and the linter. Then review your own diff ag
 Do not: merge, force-push, change CI configuration, change the broker integration's interface, add customer-specific logic to the shared code repo, or edit the principles file.
 ```
 
-**5. A Claude Project per part.** One skeleton, filled four times. The shared sections are pasted identically into all four; only the last three sections change. The per-part lines below are examples, not recommendations; replace them with yours.
+**5. One Claude Project for the whole build.** The instructions for the single Project that holds all four parts. The per-part lines are examples, not recommendations; replace them with yours.
 
 ```
-PROJECT: [build name] -- [database repo | code repo | customer-local component | broker integration]
+PROJECT: [build name] -- one Project, four parts: database repo, code repo, customer-local component, broker integration
 
-OUTCOME (shared, identical in all four Projects):
+OUTCOME:
 [paste the OUTCOME paragraph]
 
-ACCEPTANCE CRITERIA (shared):
+ACCEPTANCE CRITERIA:
 1. [YES/NO check]
 2. [YES/NO check]
 3. [YES/NO check]
 
-SHARED PRINCIPLES (identical in all four):
+SHARED PRINCIPLES (apply to every part):
 1. [ ]
 2. [ ]
 3. [ ]
 
-THIS PART'S JOB:
-[One paragraph: what this part is responsible for, and what it is not.]
+THE FOUR PARTS (each task names the one part it is working in):
 
-THIS PART'S PRINCIPLES (no more than three). Examples:
-- Database repo: changes are additive; nothing the dashboard reads is removed or renamed without a migration and a note to PR PM.
-- Code repo: nothing customer-specific lives here; if a line only makes sense for one customer, it belongs in the customer-local component.
-- Customer-local component: configuration first, code only when configuration cannot do it; anything a second customer needs moves to the code repo.
-- Broker integration: use the broker's existing, documented interface; this build does not change it.
+Database repo -- [one line: what it is responsible for, and what it is not]
+  - Changes are additive; nothing the dashboard reads is removed or renamed without a migration and a note to PR PM.
+
+Code repo -- [one line]
+  - Nothing customer-specific lives here; if a line only makes sense for one customer, it belongs in the customer-local component.
+
+Customer-local component -- [one line]
+  - Configuration first, code only when configuration cannot do it; anything a second customer needs moves to the code repo.
+
+Broker integration -- [one line]
+  - Use the broker's existing, documented interface; this build does not change it.
 
 BOUNDARIES:
-Do not change the other three parts from here. If a task needs one of them, stop and say which part and why.
+A task works in one part. If it needs a change in another part, stop, name the part and why, and open a separate task for it.
 
 WHEN UNSURE:
 Ask, and quote the principle you are unsure about.
 
 SOURCE OF TRUTH:
-[repo]/docs/PRINCIPLES.md. If this text and that file disagree, the file wins; tell me they disagree.
+docs/PRINCIPLES.md in the code repo. If this text and that file disagree, the file wins; tell me they disagree.
 ```
 
 **6. The PR check.** For a human reviewer, or for any assistant you hand a pull request to.
