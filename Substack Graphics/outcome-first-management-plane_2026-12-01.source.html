@@ -1,0 +1,134 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+  html,body{margin:0;background:#FAFAF7}
+  svg{display:block;font-family:"Helvetica Neue",Arial,sans-serif}
+  .t{font-size:22px;font-weight:700;fill:#1B2430}
+  .h{font-size:15px;font-weight:700;fill:#1B2430;letter-spacing:.04em}
+  .b{font-size:14px;fill:#2C3640}
+  .s{font-size:12.5px;fill:#5A6672}
+  .lab{font-size:12px;font-weight:700;fill:#5A6672;letter-spacing:.08em}
+</style></head><body>
+<svg width="1600" height="980" viewBox="0 0 1600 980" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#5A6672"/>
+    </marker>
+  </defs>
+
+  <text x="60" y="58" class="t">One build, one Project: the management plane</text>
+  <text x="60" y="84" class="s">Agree the outcome and the principles first. Everything after that reads from the same page.</text>
+
+  <!-- People: left -->
+  <rect x="60" y="150" width="230" height="250" rx="10" fill="#FFFFFF" stroke="#C9CFD6"/>
+  <text x="80" y="180" class="lab">PEOPLE</text>
+  <text x="80" y="214" class="h">Manager</text>
+  <text x="80" y="236" class="s">asks the questions</text>
+  <text x="80" y="278" class="h">Dev lead</text>
+  <text x="80" y="300" class="s">writes the answers down</text>
+  <text x="80" y="346" class="b">Two conversations,</text>
+  <text x="80" y="366" class="b">an hour or so each,</text>
+  <text x="80" y="386" class="b">before the first commit</text>
+
+  <!-- The Project (plane) -->
+  <rect x="350" y="120" width="880" height="700" rx="14" fill="#EEF3F8" stroke="#2F5D8A" stroke-width="2.5"/>
+  <text x="378" y="152" class="lab" fill="#2F5D8A">CLAUDE PROJECT  ·  THE MANAGEMENT PLANE</text>
+
+  <!-- Outcome band -->
+  <rect x="378" y="170" width="824" height="74" rx="8" fill="#1F3A5A"/>
+  <text x="400" y="200" class="h" fill="#FFFFFF" style="fill:#fff">OUTCOME</text>
+  <text x="400" y="226" class="b" style="fill:#DCE6F0">Who uses the dashboard, which decision it helps them make, and how you will know it did</text>
+
+  <!-- Criteria + principles -->
+  <rect x="378" y="258" width="400" height="118" rx="8" fill="#FFFFFF" stroke="#9FB3C8"/>
+  <text x="398" y="286" class="h">3 ACCEPTANCE CRITERIA</text>
+  <text x="398" y="314" class="b">YES / NO checks the build</text>
+  <text x="398" y="336" class="b">has to pass at the end</text>
+  <text x="398" y="360" class="s">(the three checks from 3 Nov)</text>
+
+  <rect x="802" y="258" width="400" height="118" rx="8" fill="#FFFFFF" stroke="#9FB3C8"/>
+  <text x="822" y="286" class="h">3 TO 5 SHARED PRINCIPLES</text>
+  <text x="822" y="314" class="b">Testable rules every part keeps,</text>
+  <text x="822" y="336" class="b">so anyone can say no to a PR</text>
+  <text x="822" y="360" class="s">source of truth: docs/PRINCIPLES.md</text>
+
+  <!-- Four parts -->
+  <text x="378" y="412" class="lab">FOUR PARTS, ONE THREAD PER TASK</text>
+
+  <g>
+    <rect x="378" y="428" width="194" height="200" rx="8" fill="#FFFFFF" stroke="#C9CFD6"/>
+    <text x="394" y="458" class="h">Database repo</text>
+    <text x="394" y="490" class="s">Changes are</text>
+    <text x="394" y="508" class="s">additive. Nothing</text>
+    <text x="394" y="526" class="s">the dashboard reads</text>
+    <text x="394" y="544" class="s">is removed without</text>
+    <text x="394" y="562" class="s">a migration.</text>
+  </g>
+  <g>
+    <rect x="588" y="428" width="194" height="200" rx="8" fill="#FFFFFF" stroke="#C9CFD6"/>
+    <text x="604" y="458" class="h">Code repo</text>
+    <text x="604" y="490" class="s">Shared by every</text>
+    <text x="604" y="508" class="s">customer. Nothing</text>
+    <text x="604" y="526" class="s">customer-specific</text>
+    <text x="604" y="544" class="s">lives here.</text>
+  </g>
+  <g>
+    <rect x="798" y="428" width="194" height="200" rx="8" fill="#FFFFFF" stroke="#C9CFD6"/>
+    <text x="814" y="458" class="h">Customer-local</text>
+    <text x="814" y="490" class="s">Unique to each</text>
+    <text x="814" y="508" class="s">customer.</text>
+    <text x="814" y="526" class="s">Configuration first;</text>
+    <text x="814" y="544" class="s">what a second</text>
+    <text x="814" y="562" class="s">customer needs</text>
+    <text x="814" y="580" class="s">moves to code.</text>
+  </g>
+  <g>
+    <rect x="1008" y="428" width="194" height="200" rx="8" fill="#FFFFFF" stroke="#C9CFD6" stroke-dasharray="6 4"/>
+    <text x="1024" y="458" class="h">Broker integration</text>
+    <text x="1024" y="490" class="s">An existing component.</text>
+    <text x="1024" y="508" class="s">Use its documented</text>
+    <text x="1024" y="526" class="s">interface; this build</text>
+    <text x="1024" y="544" class="s">does not change it.</text>
+  </g>
+
+  <!-- Boundary rule -->
+  <rect x="378" y="648" width="824" height="52" rx="8" fill="#FFF7E8" stroke="#E0B867"/>
+  <text x="398" y="680" class="b"><tspan font-weight="700">Boundary:</tspan> a task works in one part. Needs another part? Stop, name it, open a separate task.</text>
+
+  <!-- PR flow along bottom inside plane -->
+  <text x="378" y="736" class="lab">EVERY PULL REQUEST</text>
+  <rect x="378" y="750" width="248" height="48" rx="24" fill="#FFFFFF" stroke="#7B8794"/>
+  <text x="502" y="780" class="b" text-anchor="middle">PR Dev bot drafts it</text>
+  <rect x="666" y="750" width="248" height="48" rx="24" fill="#FFFFFF" stroke="#7B8794"/>
+  <text x="790" y="772" class="b" text-anchor="middle">PR PM bot checks it</text>
+  <text x="790" y="790" class="s" text-anchor="middle">YES / NO / CAN'T TELL</text>
+  <rect x="954" y="750" width="248" height="48" rx="24" fill="#1F3A5A"/>
+  <text x="1078" y="780" class="b" text-anchor="middle" style="fill:#fff">The lead merges, or says no</text>
+  <line x1="628" y1="774" x2="662" y2="774" stroke="#5A6672" stroke-width="2" marker-end="url(#ar)"/>
+  <line x1="916" y1="774" x2="950" y2="774" stroke="#5A6672" stroke-width="2" marker-end="url(#ar)"/>
+
+  <!-- Bots: right -->
+  <rect x="1290" y="150" width="250" height="250" rx="10" fill="#FFFFFF" stroke="#C9CFD6"/>
+  <text x="1310" y="180" class="lab">AI HELPERS</text>
+  <text x="1310" y="214" class="h">PR PM bot</text>
+  <text x="1310" y="236" class="s">holds the outcome, writes</text>
+  <text x="1310" y="254" class="s">the issue, checks every PR</text>
+  <text x="1310" y="272" class="s">against outcome and principles</text>
+  <text x="1310" y="314" class="h">PR Dev bot</text>
+  <text x="1310" y="336" class="s">drafts and pre-reviews code</text>
+  <text x="1310" y="354" class="s">against the principles</text>
+  <text x="1310" y="386" class="s" font-style="italic">Neither bot merges anything.</text>
+
+  <!-- Arrows people -> plane, bots <-> plane -->
+  <line x1="292" y1="275" x2="374" y2="215" stroke="#5A6672" stroke-width="2.2" marker-end="url(#ar)"/>
+  <text x="296" y="232" class="s">agree</text>
+  <line x1="1288" y1="250" x2="1206" y2="215" stroke="#5A6672" stroke-width="2.2" marker-end="url(#ar)" marker-start="url(#ar)"/>
+  <text x="1236" y="276" class="s">read</text>
+  
+
+  <!-- footer -->
+  <text x="60" y="880" class="s">One Project per build, not per repository: every thread starts holding the same outcome and principles,</text>
+  <text x="60" y="900" class="s">and the principles file in the repo stays the source of truth. When a principle changes, it changes through a pull request.</text>
+  <text x="60" y="940" class="lab">THE INTERESTING PARTS  ·  CHANGING MANAGEMENT</text>
+</svg>
+</body></html>
