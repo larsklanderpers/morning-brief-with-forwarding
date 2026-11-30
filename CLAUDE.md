@@ -5,18 +5,17 @@ Read this before acting in this project. It defines what runs unattended and wha
 
 ## Current week plan
 
-**`References\week-plan_2026-11-02.md` -- covers Mon 2 to Sun 8 Nov 2026.** Read it before drafting,
+**`References\week-plan_2026-11-30.md` -- covers Mon 30 Nov to Sun 6 Dec 2026.** Read it before drafting,
 scheduling or shaping anything in that window. **Start every session by reading its status board** -- it is the handoff.
 
-⏩ **Shifted 30 Oct 2026 on his word:** the 26 Oct-1 Nov week moved 7 days, day for day, except **Sat 31 Oct, the
-Duet piece**, whose row is on the `week-plan_2026-10-26.md` board. The 19 Oct drafts keep their original filenames;
-the 2 Nov plan's banner maps them, and a perishability re-check is owed on each before it is touched.
+⏩ **Restart week, 30 Nov 2026:** nothing published between Tue 3 Nov and 30 Nov, and the briefs were down 3-29 Nov.
+The 2 Nov plan's undrafted days did not run; its drafts are bench only and perishable.
 
 **One board per plan.** A day's chat **edits the existing board**; it does not open a new one. The rule,
 the grep that enforces it and the reason it exists are under *One chat per piece* below — **that is its
 home, so it survives this pointer being rewritten every Monday.**
 
-Superseded and not to be drafted from (except Sat 31 above): `week-plan_2026-10-26.md` (26 Oct-1 Nov, deferred), `week-plan_2026-10-19.md` (19-25 Oct, deferred), `week-plan_2026-10-12.md` (12-18 Oct) and earlier.
+Superseded and not to be drafted from: `week-plan_2026-11-02.md` (2-8 Nov), `week-plan_2026-10-26.md` (26 Oct-1 Nov, deferred), `week-plan_2026-10-19.md` (19-25 Oct, deferred), `week-plan_2026-10-12.md` (12-18 Oct) and earlier.
 
 ## Slot charter (adopted 10 Sep 2026)
 
