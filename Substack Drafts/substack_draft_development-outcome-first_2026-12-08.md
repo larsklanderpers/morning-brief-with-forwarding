@@ -1,10 +1,10 @@
 <!--
-Status: Draft v1 -- 30 Nov 2026. Not panelled. Not scheduled.
+Status: Draft v1 -- 30 Nov 2026, retargeted to 8 Dec on 1 Dec ("four weeks" -> "five weeks"). Not panelled. Not scheduled.
 Section: Changing Management
 Function: DEVELOPMENT, part 1 of a several-week arc (week 1 = outcome + design principles, no code)
 Thread: Adoption and Change -- the function-by-function run (support 3 Nov; development from 1 Dec)
 Builds on: Tue 3 Nov "The First Conversation" (the three checks become this build's acceptance criteria); Sat 31 Oct Duet piece (Grok Bot, two chiefs of staff, Projects in Claude Code)
-Date: Tue 1 Dec 2026
+Date: Tue 8 Dec 2026 (moved from Tue 1 Dec on his word, 1 Dec: publishing restarts 8 Dec)
 TUESDAY GATE: PASS (per week-plan_2026-11-30.md) -- manager's act: agree the outcome and the principles with the dev lead before any code, then hand both to two bots and one Claude Project over all four parts.
 -->
 
@@ -20,6 +20,7 @@ SOURCES USED
 - References/research_sat24-duet-projects-grok_2026-10-23.md (primaries read 23 Oct), via the published Duet piece: two products called Projects (classic chat folder vs the agentic one in Claude Code); "A project belongs to one user. You can't share a project."; Grok Premium at $30/month is his tier. The text dates the Projects claim to October. RE-CHECK before scheduling: the Claude Code Projects beta said Team/Enterprise and sharing "will follow"; if that has shipped, the caution sentence changes.
 
 OPEN [YOUR TAKE]
+5. (added 1 Dec) The support-rubric callback the 3 Nov Note promised for "next week".
 1. The real build, anonymised (what the dashboard is for, customer type, what it replaces).
 2. What PR PM and PR Dev actually do in his setup, where they sit, and what each got wrong first.
 3. His first three to five design principles (five proposals inside the marker, not in the body).
@@ -41,7 +42,9 @@ Think about hiring movers. Book a crew of four, label every box with the room it
 
 Coding agents are the crew of twelve. Plenty of development teams have them now, in one form or another (assistants that draft code, bots that open pull requests, agents that fix their own failing tests). What fewer of them seem to have is the floor plan: a written outcome for the thing being built, and a short list of principles that let a reviewer, or a bot, look at one pull request and say that box goes in the kitchen, not the garage.
 
-On 3 November this run started with support, and I said the following Tuesday it would move to another function. That Tuesday arrived four weeks later than promised; the function is development, and it gets more than one week. This is the first of several Tuesdays on a single build. Today is the outcome and the design principles, with no code at all; later Tuesdays take the build itself, the reviews, and the piece that has to live at each customer. The three checks from support carry straight over, too. Here they become the acceptance criteria for the build, written down before anyone opens an editor.
+On 3 November this run started with support, and I said the following Tuesday it would move to another function. That Tuesday arrived five weeks later than promised; the function is development, and it gets more than one week. This is the first of several Tuesdays on a single build. Today is the outcome and the design principles, with no code at all; later Tuesdays take the build itself, the reviews, and the piece that has to live at each customer. The three checks from support carry straight over, too. Here they become the acceptance criteria for the build, written down before anyone opens an editor.
+
+<!-- [YOUR TAKE] 5 -- PRINTED PROMISE from the 3 Nov Note: "Next week, in addition to a new desk, we'll briefly call back to the rubric and see how we went in the first week." Two or three sentences: how the support checks have held up since 3 Nov (what the team's grading showed, whether the outage definitions stuck). Or cut the promise knowingly; it is in public. -->
 
 ## Cheap code, expensive agreement
 
